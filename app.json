@@ -1,7 +1,8 @@
 {
   "expo": {
     "name": "Foody",
-    "slug": "Foody",
+    "slug": "foody",
+    "owner": "khanday",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -26,6 +27,11 @@
     "web": {
       "bundler": "metro",
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fd5bdeb7-2b70-41fc-9ac8-3ec8ea2265cd"
+      }
     }
   }
 }

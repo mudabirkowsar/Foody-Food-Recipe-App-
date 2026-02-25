@@ -14,7 +14,10 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -22,11 +25,20 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.khanday.MovieApp"
+      "package": "com.khanday.MovieApp",
+      "runtimeVersion": "1.0.0"
     },
     "web": {
       "bundler": "metro",
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f207083c-06a7-4cc4-9530-dcc456c14b54"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f207083c-06a7-4cc4-9530-dcc456c14b54"
     }
   }
 }
